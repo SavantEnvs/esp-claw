@@ -1,0 +1,11 @@
+project: savantenvs/esp-claw
+target: skill-registry
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/skill-registry/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_skill_registry
+    libfuzzer: true
+    timeout: 5

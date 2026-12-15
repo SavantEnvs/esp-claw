@@ -1,0 +1,11 @@
+project: savantenvs/esp-claw
+target: event-router
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/event-router/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_event_router
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,11 @@
+project: savantenvs/esp-claw
+target: llm-openai-responses
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/llm-openai-responses/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_llm_openai_responses
+    libfuzzer: true
+    timeout: 5

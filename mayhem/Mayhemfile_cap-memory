@@ -1,0 +1,11 @@
+project: savantenvs/esp-claw
+target: cap-memory
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/cap-memory/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_cap_memory
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,1 @@
+{"ok":true,"result":[{"update_id":3,"message":{"message_id":12,"chat":{"id":42},"document":{"file_id":"doc1","file_name":"../report.pdf","mime_type":"application/pdf"},"text":"see file"}},{"update_id":3,"message":{"message_id":12,"chat":{"id":42},"text":"dup"}}]}

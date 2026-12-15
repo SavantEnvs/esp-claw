@@ -1,0 +1,1 @@
+A{"content":[{"type":"text","text":"hello"},{"type":"tool_use","id":"t1","name":"get_time","input":{}}]}

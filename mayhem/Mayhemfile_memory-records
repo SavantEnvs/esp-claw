@@ -1,0 +1,11 @@
+project: savantenvs/esp-claw
+target: memory-records
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/memory-records/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_memory_records
+    libfuzzer: true
+    timeout: 5

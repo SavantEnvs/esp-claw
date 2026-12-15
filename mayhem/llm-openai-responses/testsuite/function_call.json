@@ -1,0 +1,1 @@
+A{"output":[{"type":"message","content":[{"type":"output_text","text":"hello"}]},{"type":"function_call","call_id":"c1","name":"get_time","arguments":"{}"}]}

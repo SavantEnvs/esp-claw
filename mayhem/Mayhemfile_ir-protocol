@@ -1,0 +1,11 @@
+project: savantenvs/esp-claw
+target: ir-protocol
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ir-protocol/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_ir_protocol
+    libfuzzer: true
+    timeout: 5

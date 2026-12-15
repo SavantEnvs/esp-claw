@@ -1,0 +1,11 @@
+project: savantenvs/esp-claw
+target: session-mgr
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/session-mgr/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_session_mgr
+    libfuzzer: true
+    timeout: 5

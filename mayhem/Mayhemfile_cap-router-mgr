@@ -1,0 +1,11 @@
+project: savantenvs/esp-claw
+target: cap-router-mgr
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/cap-router-mgr/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_cap_router_mgr
+    libfuzzer: true
+    timeout: 5

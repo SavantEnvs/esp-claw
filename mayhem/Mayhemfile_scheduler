@@ -1,0 +1,11 @@
+project: savantenvs/esp-claw
+target: scheduler
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/scheduler/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_scheduler
+    libfuzzer: true
+    timeout: 5
